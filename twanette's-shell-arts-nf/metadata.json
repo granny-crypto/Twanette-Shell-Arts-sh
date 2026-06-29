@@ -1,0 +1,8 @@
+{
+  "name": "Twanette's Shell Arts",
+  "description": "An elegant, slow-made e-commerce gallery utilizing high-contrast warm palettes, custom scroll indicators, modular cart systems, and direct WhatsApp checkout flows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
